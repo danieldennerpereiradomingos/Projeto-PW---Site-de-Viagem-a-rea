@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aero Azul | Agência de Viagens </title>
+    <link rel="stylesheet" href="style.css"><!--Link do css-->
+    <link rel="shortcut icon" href="IMAGENS/aeroazul_logo.png" type="image/x-icon"> <!--Serve pra colocar a imagem na aba-->
+</head>
+
+<body>
+
+    <header><!--Cabeçalho do site com botões funcionais-->
+    <a class="reset" href="index.html">
+        <h1> ✈ Aero Azul</h1><!--Texto principal do header-->
+    </a>
+        <a href="#inicio">Início</a><!-- O href define para onde o link vai levar -->
+        <a href="#pesquisar-voos">Pesquisar voos</a>
+        <a href="#destinos">Destinos</a>
+        <a href="páginacadastro.html">Cadastrar-se</a>
+    </header>
+
+    
+
+    <section id="inicio" class="hero"><!-- herobanner principal que aparece quando abrir o site -->
+        <h1>Viaje para o mundo com a Aero Azul</h1>
+        <p>Conforto, segurança e destinos que combinam com você.</p><!-- Paragrafro, texto-->
+
+        <a href="#pesquisar-voos"><!-- Botão que leva a outra parte do html-->
+            <button>Buscar passagens</button>
+        </a>
+    </section>
+
+     <section class="caixa">
+
+        <h2></h2>
+
+        <div class="carrossel" id="carrossel"><!-- Carrossel funcional que se move sozinho, simulando sites como apple e decolar-->
+
+            <article class="card-destino">
+                <img src="IMAGENS/promoção1.jpg" alt="promo1">
+                <div class="info">
+                </div>
+            </article>
+
+            <article class="card-destino">
+                <img src="IMAGENS/promoção2.webp" alt="promo2">
+                <div class="info">
+                </div>
+            </article>
+
+            <article class="card-destino">
+                <img src="IMAGENS/Promoção 3.jpg" alt="promo3">
+                <div class="info">
+                </div>
+            </article>
+
+        </div>
+
+    <main>
+
+        <section class="caixa" id="pesquisar-voos"> <!-- Formulário para simular uma busca de passagens -->
+            <h2>Pesquisar voos</h2>
+
+            <form class="container">
+                <input type="text" placeholder="Origem (ex: São Paulo)" required>
+                <input type="text" placeholder="Destino (ex: Paris)" required>
+                <input type="date" required>
+
+                <button type="submit">Buscar</button><!-- Botão pra enviar os dados do formulário(Só estética) -->
+            </form>
+        </section>
+
+    </main>
+
+    <h2 id="destinos"> Passagens aéreas populares </h2><!-- id serve para indentificar o "nome" pra onde achar-->
+
+
+        <div class="container-cards"><!-- Cards ativos com imagem, simulando passagens de viagem aérea-->
+
+        <div class="card"><!-- Card das passagens de viagem do site-->
+    <img src="IMAGENS/França_paris.jpg" alt="Paris">
+
+    <div class="card-body">
+        <span class="tag">Passagem</span>
+
+        <h3> Voos para Paris </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 4.732</strong>
+        </div>
+
+        <a href="IMAGENS/páginacadastro.html"><!-- Botão que responde e redireciona ao link do href-->
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+        </div>
+
+      <div class="card">
+    <img src="IMAGENS/Eua_novaiorque.jpg" alt="Nova York">
+
+    <div class="card-body">
+        <span class="tag">Passagem</span>
+
+        <h3> Voos para Nova Iorque </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 3.923</strong>
+        </div>
+
+         <a href="IMAGENS/páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+      </div>
+
+      <div class="card">
+    <img src="IMAGENS/Japão_Tóquio.avif" alt="Tóquio">
+
+    <div class="card-body">
+        <span class="tag"> Passagem </span>
+
+        <h3> Voos para Tóquio </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 3.790</strong>
+        </div>
+
+         <a href="IMAGENS/páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+      </div>
+
+      <div class="card">
+    <img src="IMAGENS/italia_roma.jpeg" alt="Roma">
+
+    <div class="card-body">
+        <span class="tag"> Passagem </span>
+
+        <h3> Voos para Roma </h3>
+        <p>Saindo de São Paulo</p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 4.183</strong>
+        </div>
+
+         <a href="IMAGENS/páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+      </div>
+
+      <div class="card">
+    <img src="IMAGENS/espanha_barcelona.jpg" alt="Barcelona">
+
+    <div class="card-body">
+        <span class="tag">Passagem</span>
+
+        <h3> Voos para Barcelona </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 3.982</strong>
+        </div>
+
+        <a href="IMAGENS/páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+</div>
+
+ <div class="card">
+    <img src="IMAGENS/brasil_riodejaneiro.jpg" alt="Brasil">
+
+    <div class="card-body">
+        <span class="tag">Passagem</span>
+
+        <h3> Voos para Rio de Janeiro </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 845</strong>
+        </div>
+
+        <a href="IMAGENS/páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+</div>
+
+ <div class="card">
+    <img src="IMAGENS/Egito_cairo.jpg" alt="Egito">
+
+    <div class="card-body">
+        <span class="tag">Passagem</span>
+
+        <h3> Voos para Cairo </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 4.368</strong>
+        </div>
+
+         <a href="páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+</div>
+
+ <div class="card">
+    <img src="IMAGENS/Eua_Losangeles.jpg" alt="Los angeles">
+
+    <div class="card-body">
+        <span class="tag">Passagem</span>
+
+        <h3> Voos para Los angeles </h3>
+        <p> Saindo de São Paulo </p>
+        <p> Por Aero Azul</p>
+
+        <div class="preco">
+            <span> Preço Ida e Volta </span>
+            <strong>R$ 4.425</strong>
+        </div>
+
+         <a href="páginacadastro.html">
+        <button> Ver Oferta </button>
+        </a>
+
+    </div>
+</div>
+        </div>
+
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aero Azul - Todos os direitos reservados</p>
+    </footer>
+
+   <script>
+   // Pega o carrossel pelo id
+const carrossel = document.getElementById("carrossel");
+
+// Verifica se o carrossel existe
+if (carrossel) {
+
+    // Ao clicar, avança ou volta as imagens
+    carrossel.addEventListener("click", (e) => {
+
+        // Calcula onde ocorreu o clique
+        const rect = carrossel.getBoundingClientRect();
+        const clickX = e.clientX - rect.left;
+        const largura = rect.width;
+
+        // Esquerda volta e direita avança
+        const direcao = clickX < largura / 2 ? -1 : 1;
+
+        // Faz a animação de rolagem
+        carrossel.scrollBy({
+            left: largura * direcao,
+            behavior: "smooth"
+        });
+    });
+
+    // Troca automaticamente as imagens a cada 4 segundos
+    setInterval(() => {
+
+        const largura = carrossel.clientWidth;
+
+        // Quando chegar ao final, volta para o começo
+        if (
+            carrossel.scrollLeft + largura >=
+            carrossel.scrollWidth - 10
+        ) {
+            carrossel.scrollTo({
+                left: 0,
+                behavior: "smooth"
+            });
+        } else {
+
+            // Passa para a próxima imagem
+            carrossel.scrollBy({
+                left: largura,
+                behavior: "smooth"
+            });
+        }
+    }, 4000);
+}
+</script>
+
+</body>
+</html>
